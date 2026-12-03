@@ -1,0 +1,74 @@
+{
+  "events": [
+    {
+      "user": "anna",
+      "access": "successful",
+      "ip": "192.168.1.10",
+      "mfa": true,
+      "timestamp": "2026-12-03T08:00:00Z"
+    },
+    {
+      "user": "erik",
+      "access": "failed",
+      "ip": "192.168.1.50",
+      "mfa": false,
+      "timestamp": "2026-12-03T08:01:00Z"
+    },
+    {
+      "user": "erik",
+      "access": "failed",
+      "ip": "192.168.1.50",
+      "mfa": false,
+      "timestamp": "2026-12-03T08:02:00Z"
+    },
+    {
+      "user": "erik",
+      "access": "failed",
+      "ip": "192.168.1.50",
+      "mfa": false,
+      "timestamp": "2026-12-03T08:03:00Z"
+    },
+    {
+      "user": "markus",
+      "access": "successful",
+      "ip": "10.0.0.25",
+      "mfa": false,
+      "timestamp": "2026-12-03T08:04:00Z"
+    },
+    {
+      "user": "sara",
+      "access": "successful",
+      "ip": "192.168.1.20",
+      "mfa": true,
+      "timestamp": "2026-12-03T08:05:00Z"
+    },
+    {
+      "user": "unknown_user",
+      "access": "failed",
+      "ip": "172.16.0.50",
+      "mfa": false,
+      "timestamp": "2026-12-03T08:06:00Z"
+    },
+    {
+      "user": "oscar",
+      "access": "successful",
+      "ip": "10.0.0.30",
+      "mfa": false,
+      "timestamp": "2026-12-03T08:07:00Z"
+    },
+    {
+      "user": "david",
+      "access": "failed",
+      "ip": "172.16.0.51",
+      "mfa": false,
+      "timestamp": "2026-12-03T08:08:00Z"
+    },
+    {
+      "user": "emma",
+      "access": "successful",
+      "ip": "192.168.1.40",
+      "mfa": true,
+      "timestamp": "2026-12-03T08:09:00Z"
+    }
+  ]
+}

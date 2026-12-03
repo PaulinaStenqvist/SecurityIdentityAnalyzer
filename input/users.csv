@@ -1,0 +1,9 @@
+username,last_login,status,role
+anna,2026-12-01,active,user
+david,2026-08-15,disabled,user
+erik,2026-09-01,active,admin
+sara,2026-11-30,active,user
+markus,2026-07-10,disabled,admin
+lisa,2026-10-12,active,user
+oscar,2026-06-05,active,admin
+emma,2026-11-28,active,user

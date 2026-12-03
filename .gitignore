@@ -1,0 +1,8 @@
+/output/analysis.log
+/output/security_report.csv
+/output/findings.json
+/.env
+/.env.*
+!/.env.example
+*.local
+*.secret
